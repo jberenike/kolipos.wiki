@@ -141,4 +141,38 @@ Jaͤger NN
 5. Da es sich um ein Gedicht handelt, ist der Fall natürlich problematisch. Wir haben haben uns aber für ein ADV entschieden, da das „doch“ nicht "am Anfang des nebengeordneten Satzes“ (S. 61) steht, und für uns als Diskurspartikel verwendet wurde (das Gedicht findest du hier: http://www.deutschestextarchiv.de/book/view/eichendorff_gedichte_1837/?hl=Jaͤger&p=260). Darüber lässt sich natürlich streiten, aber, wie schon gesagt, es handelt sich hierbei um ein Gedicht und diese sind einfach schwierig.
 ***
 
+annotation errors (8 january 2018)
+16: züchtigen	AJDA -> VVIZU
+25: als	KOUS -> KOKOM
+27: u.	APPR -> KON
+29: w.	NN -> ADV
+28: wollen	VMFIN -> VMINF
+33683: einander	PPER -> PRF
+33689: als	KOUS -> KON
+85423: aber	ADV -> KON
+37503: bis	ADV -> APPR
+2898: ende	NN -> VVFIN
+2738: nd	FM.xy -> FM
+2739: ed.	FM.xy -> FM
+2740: 1847	FM.xy -> FM
+43765: mich	PRF -> PPER
+43770: zufrieden	ADJD -> PTKVZ
+43772: lieber	ADV -> ADJA
+13620: übernehmen	VVINF -> VVFIN
+10948: aus	APPR -> APZR
+10965: fortgeblaſen	VVPP -> ADJD
+10972: aus	APPR -> APZR
+10996: Erlaß	VVFIN -> NN
+10998: Preuß.	NN -> NE
+86502: vermehrt	ADJD -> VVPP
+22694: einkleiden	VVINF -> VVFIN
+22699: die	ART -> PRELS
+22702: verduͤſtern	VVINF -> VVFIN
+22704: aufklaͤren	VVINF -> VVFIN
+22766: naͤhern	VVINF -> VVFIN
+22769: Klare	ADJA -> NN
+22775: gewaltiger	ADJA -> ADJD
+22777: einander	ADV -> PRF
+20963: mehrere	PIAT -> ADJA
+8587: a.	XY -> ADJA
 
